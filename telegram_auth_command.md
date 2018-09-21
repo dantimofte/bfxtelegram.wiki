@@ -1,2 +1,11 @@
 ## Introduction
-The extension class `telegram.ext.JobQueue` allows you to perform tasks with a delay or even periodically, at a set interval. Among many other things, you can use it to send regular updates to your subscribers.
+The command /auth is used to authenticate  to the bot. All the commands that access your bitfinex account will require you to be authenticated
+## Usage
+/auth password
+password is set in your .env file
+
+## Example
+```
+Dan Timofte, [Sep 21, 2018 at 12:04:00 PM]: /auth Welcome123
+qapla, [Sep 21, 2018 at 12:04:11 PM]: authentication successfull
+```
