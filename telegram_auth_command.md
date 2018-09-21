@@ -8,6 +8,6 @@ password is set in your .env file
 
 ## Example
 ```
-Dan Timofte, [Sep 21, 2018 at 12:04:00 PM]: /auth something_secure
+Dan Timofte, [Sep 21, 2018 at 12:04:00 PM]: /auth Welcome123
 qapla, [Sep 21, 2018 at 12:04:11 PM]: authentication successfull
 ```
