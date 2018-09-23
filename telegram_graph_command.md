@@ -17,4 +17,4 @@ The parameter "symbol" is mandatory if a default symbol is not set.
 
 ## Examples
 A graph using the standard color theme.
-![Output](https://i.imgur.com/Ufeagoq)
+![Output](https://i.imgur.com/Ufeagoq.png)
