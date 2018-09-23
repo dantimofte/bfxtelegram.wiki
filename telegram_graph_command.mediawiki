@@ -1,5 +1,5 @@
 ## Introduction
-The command /graph "tradepair" return a picture containing the hourly candle chart, the active order book, volume and RSI
+The command /graph return a picture containing the hourly candle chart, the active order book, volume and RSI
  
 ## Usage
 ```
@@ -16,3 +16,4 @@ The parameter "symbol" is mandatory if a default symbol is not set.
 - /option defaultpair symbol
 
 ## Examples
+
