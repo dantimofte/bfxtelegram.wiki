@@ -1,0 +1,6 @@
+        "/set defaultpair symbol\n"
+        "  symbols : iotusd, btcusd, ltcusd, ethusd\n"
+        "/set graphtheme theme\n"
+        "  themes : standard, colorblind, monochrome\n"
+        "/set calctype type\n"
+        "  ex : /set calctype position_tIOTUSD\n"
