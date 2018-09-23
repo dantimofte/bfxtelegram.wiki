@@ -16,5 +16,14 @@ The parameter "symbol" is mandatory if a default symbol is not set.
 - /option defaultpair symbol
 
 ## Examples
-A graph using the standard color theme.
+Graph using the standard color theme.
+- /graph iotusd
 ![Output](https://i.imgur.com/wjbpje7.jpg)
+
+Graph using the colorblind theme.
+- /graph ethusd
+![Output](https://i.imgur.com/1l3lM3S.jpg)
+
+Graph using the monochrome theme.
+- /graph btcusd
+![Output](https://i.imgur.com/Z7v5vUR.jpg)
