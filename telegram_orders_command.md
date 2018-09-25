@@ -7,4 +7,4 @@ the posibility to cancel or update them.
 
 ## Demo
 
-[Imgur](https://i.imgur.com/YQqtNVv.png)
+![Output](https://i.imgur.com/YQqtNVv.png)
