@@ -9,7 +9,7 @@ Using this command you can set some default parameters to be used for the other 
 - /set defaultpair [symbol] (used for /graph)
 - /set calctype [type] (used for /calc)
 
-##Examples:
+##Examples
 ```
 /set defaultpair iotusd
 defaultpair was set to iotusd
