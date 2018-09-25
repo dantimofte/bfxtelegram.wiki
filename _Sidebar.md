@@ -3,4 +3,4 @@
 2. [auth](https://github.com/dantimofte/bfxtelegram/wiki/telegram_auth_command)
 3. [graph](https://github.com/dantimofte/bfxtelegram/wiki/telegram_graph_command)
 4. [set](https://github.com/dantimofte/bfxtelegram/wiki/telegram_set_command)
-5. [Avoiding flood limits]()
+5. [orders](https://github.com/dantimofte/bfxtelegram/wiki/telegram_orders_command)
