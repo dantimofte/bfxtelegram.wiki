@@ -4,4 +4,4 @@
 3. [graph](https://github.com/dantimofte/bfxtelegram/wiki/telegram_graph_command)
 4. [set](https://github.com/dantimofte/bfxtelegram/wiki/telegram_set_command)
 5. [orders](https://github.com/dantimofte/bfxtelegram/wiki/telegram_orders_command)
-5. [neworder](https://github.com/dantimofte/bfxtelegram/wiki/telegram_neworder_command)
+6. [neworder](https://github.com/dantimofte/bfxtelegram/wiki/telegram_neworder_command)
