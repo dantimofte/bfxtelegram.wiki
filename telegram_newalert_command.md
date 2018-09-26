@@ -7,6 +7,6 @@ The command /newalert is used to set price alerts. All price alert automatically
 
 ## Example
 ```
-User : /auth something_secure
+User : /newalert iotusd 0.554
 Bot  :  Alert Set Succesfully
 ```
