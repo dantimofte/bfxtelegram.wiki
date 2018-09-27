@@ -10,10 +10,10 @@ The parameter "symbol" is mandatory if a default symbol is not set.
 
 
 ## Options
-- /option graphtheme standard
-- /option graphtheme colorblind
-- /option graphtheme monochrome
-- /option defaultpair symbol
+- /set graphtheme standard
+- /set graphtheme colorblind
+- /set graphtheme monochrome
+- /set defaultpair symbol
 
 ## Examples
 Graph using the standard color theme.
