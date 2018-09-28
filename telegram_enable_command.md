@@ -1,9 +1,8 @@
 ## Introduction
 The command /enable is used to remove bitfinex messages from the list of disabled types.
 ## Usage
-```
-/enable [msgtype](https://docs.bitfinex.com/v2/docs/abbreviations-glossary)
-```
+  - /enable [msgtype](https://docs.bitfinex.com/v2/docs/abbreviations-glossary)
+
 
 ## Example
 ```
